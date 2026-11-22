@@ -201,7 +201,7 @@ public:
 	void SetCollisionLayer(COL_LAYER a_collisionLayer);
 	void SetCollisionLayerAndGroup(COL_LAYER a_collisionLayer, std::uint32_t a_group);
 	bhkCollisionObject* GetCollisionObject() const;
-	// out of line: the engine calls this from other translation units, it is not inlined at its users
+	// noinline: the engine calls this from other translation units, it is not inlined at its users
 	__declspec(noinline) bhkCollisionObject* GetCollisionObject();
 	void UpdateRigidConstraints(bool a_enable, std::uint8_t a_arg2 = 1, std::uint32_t a_arg3 = 1);
 
