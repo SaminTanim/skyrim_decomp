@@ -4,7 +4,6 @@
 // 0xfc0310 NiPSysVolumeEmitter::LoadBinary
 // 0xfc0340 NiPSysVolumeEmitter::LinkObject
 // 0xfc0390 NiPSysVolumeEmitter::SaveBinary
-// 0xfc08d0 NiPSysVolumeEmitter::dtor
 // Adapted bodies: none
 #include "NiPSysVolumeEmitter.h"
 
